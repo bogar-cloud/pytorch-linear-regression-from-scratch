@@ -16,16 +16,18 @@ During the original exercise, manual parameter updates were accidentally left in
 | Double update, 0.012 + 0.012 | 7.5055e-9 |
 | Correct SGD, 0.024 | 7.2150e-9 |
 
-The notebook reconstructs these experiments and includes an SGD baseline at 0.012. Exact floating-point results can vary. The bug is reproduced only for comparison, not as recommended training code. A higher learning rate is not universally better; these results are specific to this synthetic dataset and training budget. No real-world generalization is claimed.
+The Python script reconstructs these experiments and includes an SGD baseline at 0.012. Exact floating-point results can vary. The bug is reproduced only for comparison, not as recommended training code. A higher learning rate is not universally better; these results are specific to this synthetic dataset and training budget. No real-world generalization is claimed.
+
+![Training loss curves](assets/loss_curves.png)
 
 ## Run locally
 
 ```bash
-pip install -r requirements.txt
-jupyter notebook linear_regression.ipynb
+python -m pip install -r requirements.txt
+python linear_regression.py
 ```
 
-Run all cells in order. CPU is sufficient. The notebook generates and saves the training curves as `loss_curves.png`.
+CPU is sufficient. The script generates and saves the training curves as `loss_curves.png`.
 
 ## Learning outcomes
 
