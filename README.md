@@ -18,6 +18,8 @@ During the original exercise, manual parameter updates were accidentally left in
 
 The notebook reconstructs these experiments and includes an SGD baseline at 0.012. Exact floating-point results can vary. The bug is reproduced only for comparison, not as recommended training code. A higher learning rate is not universally better; these results are specific to this synthetic dataset and training budget. No real-world generalization is claimed.
 
+![Training loss curves](assets/loss_curves.png)
+
 ## Run locally
 
 ```bash
